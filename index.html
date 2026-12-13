@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aayush Salvi · AI Researcher at UC San Diego</title>
+<meta name="description" content="Research and projects by Aayush Salvi on long-horizon agents, game generation and efficient reasoning in language models.">
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body id="home">
+<header><a href="#home" class="logo" aria-label="Aayush Salvi home">AS<span>.</span></a>
+<button id="menu" data-icon="menu" aria-label="Open navigation"></button>
+<a class="home" href="#home" data-icon="home" aria-label="Home"></a><label data-icon="search"><input type="search" placeholder="What do you want to explore?" aria-label="Search portfolio"><kbd>/</kbd></label>
+<button id="theme" aria-label="Toggle theme"></button>
+<a class="resume pill" href="assets/Aayush-Salvi.pdf" target="_blank">Résumé <i data-icon="arrow"></i></a>
+</header>
+<aside>
+<h2 class="library" data-icon="library">Your Library</h2>
+<nav></nav>
+<div class="links">
+<h3>Connect</h3>
+<a href="https://github.com/AayushSalvi" data-icon="github">GitHub</a>
+<a href="https://scholar.google.com/citations?user=ZRk0ebIAAAAJ" data-icon="education">Google Scholar</a>
+<a href="https://linkedin.com/in/aayush-salvi-msds-ucsd" data-icon="linkedin">LinkedIn</a>
+<a href="mailto:salviaayush36@gmail.com" data-icon="mail">Email</a>
+</div>
+<div class="location"><span data-icon="pin">San Diego, CA</span><time></time></div>
+</aside>
+<button id="shade" aria-label="Close navigation"></button>
+<main>
+
+<div id="results" hidden></div>
+<div id="content">
+<div class="hero">
+<div class="portrait" role="img" aria-label="Aayush Salvi at Baltimore’s Inner Harbor"></div>
+<div class="intro">
+<div class="eyebrow"><i data-icon="education"></i> Graduate Researcher</div>
+<h1>Aayush Salvi</h1>
+<div class="degree">M.S. in Data Science · UC San Diego</div>
+<p>I study how AI agents plan, remember, and learn from mistakes. My work spans game generation and efficient reasoning in large language models.</p>
+
+</div></div>
+<div class="actions toolbar"><button id="listen" class="play" title="Listen to paper summaries"></button><a class="pill glass" href="mailto:salviaayush36@gmail.com" data-icon="mail">Get in touch</a><a class="external" href="https://github.com/AayushSalvi" data-icon="github">GitHub</a></div>
+<section id="publications"><div class="heading"><h2>Publications</h2><a href="https://scholar.google.com/citations?user=ZRk0ebIAAAAJ">Google Scholar <i data-icon="arrow"></i></a></div><div class="cards"></div></section>
+<section id="experience"><h2>Experience</h2></section>
+<section id="projects"><div class="heading"><h2>Projects</h2><a href="https://github.com/AayushSalvi?tab=repositories">All repositories <i data-icon="arrow"></i></a></div><div class="rows"></div></section>
+<section id="education"><h2>Education</h2></section>
+<footer>© 2026 Aayush Salvi <a href="#home">Back to top ↑</a></footer>
+</div>
+</main>
+<div class="player" role="region" aria-label="Publication audio summaries">
+<audio preload="metadata"></audio>
+<button id="track" title="View paper"></button>
+<div class="transport">
+<div class="controls">
+<button id="prev" aria-label="Previous summary" data-icon="prev"></button>
+<button class="play" id="toggle"></button>
+<button id="next" aria-label="Next summary" data-icon="next"></button>
+</div>
+<div class="timeline"><span id="elapsed">0:00</span><input type="range" id="seek" min="0" step=".1" value="0" aria-label="Playback position"><span id="duration">0:00</span></div>
+</div>
+<div class="sound"><button id="mute" aria-label="Mute"></button><input id="volume" type="range" min="0" max="1" step=".01" value="1" aria-label="Volume"></div>
+</div>
+
+<dialog><button id="close" aria-label="Close paper" data-icon="close"></button><article></article></dialog>
+</body></html>
