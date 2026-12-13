@@ -8,6 +8,7 @@
   <strong><a href="https://aayushsalvi.github.io/Portfolio/">Open portfolio ↗</a></strong>
   &nbsp; · &nbsp; <a href="https://aayushsalvi.github.io/Portfolio/#projects">Projects</a>
   &nbsp; · &nbsp; <a href="https://scholar.google.com/citations?user=ZRk0ebIAAAAJ">Google Scholar</a>
+  &nbsp; · &nbsp; <a href="https://huggingface.co/dCoder30">Hugging Face</a>
   &nbsp; · &nbsp; <a href="https://aayushsalvi.github.io/Portfolio/assets/Aayush-Salvi.pdf">Résumé</a>
 </p>
 
