@@ -38,10 +38,10 @@ const projects = [
 ]
 const historyItems = [
  ['experience','Efficient Reasoning in LLMs Lab','Graduate Research Assistant · UC San Diego','Jul 2026 – Present','I work with Prof. Jingbo Shang on using process reward models to identify which reasoning steps help a language model answer correctly.'],
- ['experience','GUI Agents & LLM Systems Lab','Graduate Research Assistant · UC San Diego','Dec 2025 – Present','I work with Prof. Biwei Huang on planning and memory for game development agents. Retrieving previous repairs raised the verified fix rate from 40% to 50% across 50 paired defects.'],
+ ['experience','GUI Agents & LLM Systems Lab','Graduate Research Assistant · UC San Diego','Dec 2025 – Dec 2026','I worked with Prof. Biwei Huang on planning and memory for game development agents. Retrieving previous repairs raised the verified fix rate from 40% to 50% across 50 paired defects.'],
  ['experience','Konsultera Solutions','Software Developer · Mumbai','Apr – Aug 2025','Built a FastAPI framework for MCP tools across five or more services and reduced integration time by 60%.'],
  ['experience','Coditation Systems','Data Science Intern · Pune','Jun – Jul 2023','Used over 50,000 contract records to forecast renewals and built Power BI reports for sales planning.'],
- ['education','University of California San Diego','M.S. in Data Science','Expected Dec 2026',''],
+ ['education','University of California San Diego','M.S. in Data Science','Expected Mar 2027',''],
  ['education','Atharva College of Engineering, Mumbai','B.Tech. in Information Technology · Honors in Data Science','May 2024','']
 ]
 
