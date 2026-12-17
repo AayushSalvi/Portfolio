@@ -21,7 +21,7 @@ I study how AI agents keep track of long tasks, recover from mistakes, and impro
 | Track | Paper | Research question | Audio |
 | :---: | --- | --- | ---: |
 | 01 | [StructAgent](https://arxiv.org/abs/2607.11388) | How can an agent recover from a mistake without restarting a long task? | [0:23](https://aayushsalvi.github.io/Portfolio/assets/structagent.wav) |
-| 02 | [RSIGame](https://arxiv.org/abs/2609.39045) | How can an agent keep improving a game after it becomes playable? | [0:23](https://aayushsalvi.github.io/Portfolio/assets/rsigame.wav) |
+| 02 | [RSIGame](https://arxiv.org/abs/2609.39045) · **ICLR 2027** | How can an agent keep improving a game after it becomes playable? | [0:23](https://aayushsalvi.github.io/Portfolio/assets/rsigame.wav) |
 | 03 | [GameAnything](https://arxiv.org/abs/2611.29238) | Can a coding agent turn a visual reference into a playable game extension? | [0:19](https://aayushsalvi.github.io/Portfolio/assets/gameanything.wav) |
 
 ## Explore the projects
